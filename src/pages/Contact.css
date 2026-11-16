@@ -1,0 +1,53 @@
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 60px 40px;
+  background: white;
+
+}
+
+.contact-section h2{
+  margin-bottom: 20px;
+    color: #ff4d4d;
+
+}
+
+.contact-item{
+  display: flex; 
+  align-items: flex-end ; 
+  gap: 12px;
+  margin-bottom: 16px;
+  color: #ff4d4d;
+}
+
+.contact-item svg{
+  color: #d31a1a;
+}
+
+.contact-form{
+  display: flex; 
+  flex-direction: column; 
+  gap: 16px;
+}
+
+.contact-form input, textarea{
+  color: black;
+  border-radius: 5px;
+  border: 1px solid lightgray;
+  padding: 10px 10px;
+  font: inherit;
+}
+
+.contact-form .btn-red{
+  border: none
+}
+
+/* https://formspree.io/f/xeagqkzd */
+
+@media (max-width: 768px) {
+  .contact-section {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+}

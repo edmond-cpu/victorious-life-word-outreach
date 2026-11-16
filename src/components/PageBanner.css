@@ -1,0 +1,25 @@
+.page-banner {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 100px 40px 40px;
+  color: white;
+  background-color: #0b0b0b;
+  background-size: cover;
+  background-position: center;
+}
+
+.page-banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.breadcrumb {
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.breadcrumb a {
+  color: #ff4d4d;
+}

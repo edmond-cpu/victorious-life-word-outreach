@@ -1,0 +1,91 @@
+.giving-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  padding: 60px 40px;
+  background: white;
+}
+
+.giving-label {
+  color: #d31a1a;
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.giving-intro h2,
+.giving-ways h3 {
+  color: #111;
+  margin-bottom: 16px;
+}
+
+.giving-intro p {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.giving-ways {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.giving-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #f4f4f4;
+  border-radius: 12px;
+}
+
+.giving-icon {
+  font-size: 1.8rem;
+  color: #d31a1a;
+}
+
+.giving-card h4 {
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.giving-card p {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.giving-verse {
+  padding: 80px 40px;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url('/images/giving-banner.jpg') center / cover no-repeat;
+  background-color: #0b0b0b;
+}
+
+.verse-text {
+  max-width: 700px;
+  margin: 0 auto 16px;
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.verse-ref {
+  color: #ff4d4d;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .giving-section {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+
+  .giving-verse {
+    padding: 60px 20px;
+  }
+}
