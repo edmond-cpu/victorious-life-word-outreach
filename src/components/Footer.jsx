@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-top">
         <div className="footer-about">
           <div className="footer-brand">
-            <img src="/public/church-logo.jpg" alt="Victorious Life World Outreach logo" className="footer-logo" />
+            <img src="/church-logo.jpg" alt="Victorious Life World Outreach logo" className="footer-logo" />
             <h3>Victorious Life Word Outreach Inc.</h3>
           </div>
           <p>
