@@ -9,7 +9,7 @@
 
 .contact-section h2{
   margin-bottom: 20px;
-    color: #ff4d4d;
+    color: black;
 
 }
 
@@ -18,7 +18,7 @@
   align-items: flex-end ; 
   gap: 12px;
   margin-bottom: 16px;
-  color: #ff4d4d;
+  color: black;
 }
 
 .contact-item svg{

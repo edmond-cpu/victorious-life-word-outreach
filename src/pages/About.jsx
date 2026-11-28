@@ -27,23 +27,20 @@ export default function About() {
             <div className="about-card">
               <FaRocket/>
               <h3>Our Mission</h3>
-              <p>To preach the Gospel of Jesus Christ, win souls for the Kingdom, nurture spiritual growth, strengthen families, and empower individuals to live victorious and purposeful lives through faith in God.</p>
+              <p>To preach the Gospel to the poor, to heal the brokenhearted, to preach deliverance to the captives and to set at liberty to them that are bruised.</p>
             </div>
 
              <div className="about-card">
               <FaLowVision/>
               <h3>Our Vision</h3>
-              <p>To raise a generation of victorious believers who live according to God's Word, walk in His purpose, and become agents of positive transformation in their families, communities, and the world.</p>
+              <p>To set the captives free and liberate the oppressed.</p>
             </div>
 
               <div className="about-card">
                 <FaHeart style={{display: 'grid', justufyContent: 'center', color: '#ff4d4d'}}/>
                 <h3>Our Values</h3>
                   <p>
-                    <li>
-                       Faith: Building our lives on the promises and teachings of God's Word.
-                      Love: Demonstrating the unconditional love of Christ to everyone.
-                    </li>
+                    Jesus has the final say, turning defeats to champions, truimphing over all circumstances and rallying the race to heaven.
                   </p>
               </div>
           </section>

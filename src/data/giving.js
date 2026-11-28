@@ -4,9 +4,9 @@ export const givingWays = [
     icon: 'bank',
     title: 'Bank Transfer',
     lines: [
-      'Account Name: (Victorious Life World Outreach inc.)',
-      'Bank: (OPAY)',
-      'Account Number: (0000000000)',
+      'Account Name: (VICTORIOUS LIFE WORD OUTREACH.)',
+      'Bank: (STERLING BANK)',
+      'Account Number: (0051512081)',
     ],
   },
   {

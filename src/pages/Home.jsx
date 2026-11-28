@@ -47,7 +47,7 @@ export default function Home() {
     <section className="announcement">
       <div className="section-head">
         <h2>Latest Announcement</h2>
-        <Link to="/announcement">View All →</Link>
+        <Link to="/events">View All →</Link>
       </div>
 
       <div className="announcement-card" style={{display: 'flex' , alignItems: 'center', gap: '10px', background: '#f4f4f4'}}>

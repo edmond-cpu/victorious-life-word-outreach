@@ -2,7 +2,7 @@ export const events = [
   {
     id: 1, 
     date: '2026-11-25',
-    day: '25',
+    day: '25th',
     month: 'NOV',
     title: '25th Annual Thanksgiving Crusade',
     time: '4:00 PM prompt',
@@ -11,25 +11,25 @@ export const events = [
   {
     id: 2,
     date: '2026-11-28',
-    day: '28',
+    day: '28th',
     month: 'NOV',
-    title: 'Couples Retreat',
-    time: '10:00 AM - 2:00 PM',
+    title: 'Couples Dinner',
+    time: '5:00 pm ',
     location: 'Church Auditorium'
   },
   {
     id: 3,
     date: '2026-11-29',
-    day: '29',
+    day: '29th',
     month: 'NOV',
     title: '25th Annual Thanksgiving Service',
-    time: '10:00 AM - 2:00 PM',
+    time: '11:00 AM',
     location: 'Church Auditorium'
   },
   {
      id: 4,
      date: '2026-12-20',
-    day: '20',
+    day: '20th',
     month: 'DEC',
     title: 'Carol Service',
     time: '4pm prompt',
@@ -38,7 +38,7 @@ export const events = [
   {
      id: 4,
      date: '2026-12-31',
-    day: '31',
+    day: '31st',
     month: 'DEC',
     title: 'Cross over service',
     time: '10pm prompt',
