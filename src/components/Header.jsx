@@ -11,7 +11,7 @@ export default function Header() {
 
   return (
     <header className="header">
-      <img src="/church-logo.jpg" alt="Victorious Life World Outreach logo" className="footer-logo" />
+      <img src="/images/church-logo.jpg" alt="Victorious Life World Outreach logo" className="footer-logo" />
 
 
       <nav  onClick={(e) => { if (e.target.closest('a')) setMenuOpen(false) }}>
